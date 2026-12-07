@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/354txhb0l6h2b.css","style"]
+:HL["/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/lockup-reversed.svg","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"id","t":"d","k":"ed-advisor","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":"gigs","h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"marketplace","h":131168,"c":"$Q2"}]]
+0:{"b":"vnryC-fu4zsHKeQx5JSLw","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
